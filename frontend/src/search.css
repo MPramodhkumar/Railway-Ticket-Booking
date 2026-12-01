@@ -1,0 +1,46 @@
+.stationPicker{position:relative;min-width:0;width:100%;z-index:5}
+.stationPickerInput{height:48px;display:flex;align-items:center;gap:8px;padding:0 10px;color:#667085}
+.stationPickerInput input{min-width:0;width:100%;border:0;outline:0;background:transparent;color:#17233c}
+.stationSuggestions{position:absolute;top:calc(100% + 6px);left:0;right:0;max-height:300px;overflow:auto;background:#fff;border:1px solid #e1e7f0;border-radius:10px;box-shadow:0 16px 35px rgba(24,48,82,.18);z-index:40}
+.stationSuggestions button{width:100%;border:0;background:#fff;text-align:left;padding:11px 13px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#17233c}
+.stationSuggestions button:hover,.stationSuggestions button:focus{background:#f1f6ff}
+.stationSuggestions button span{display:flex;flex-direction:column;gap:3px}
+.stationSuggestions button small,.stationNoMatch{color:#7c8799;font-size:12px}
+.stationSuggestions button b{color:#3268d9;font-size:12px}
+.stationNoMatch{padding:14px}
+.compactSearch>.stationPicker{flex:1;min-width:190px}
+.compactSearch .stationPickerInput{height:38px;padding:0 6px}
+.compactSearch .stationPickerInput input{width:100%;min-width:100px}
+.searchFilters .priceRange{width:100%;accent-color:#3268d9;margin-top:12px}
+.searchFilters label{line-height:1.45}
+.expandedTrainCard{grid-template-columns:1.2fr 1.4fr .8fr}
+.compactSearch .stationSuggestions{height:auto;display:block;padding:0;border-right:0}
+.trainIdentity small{display:block;color:#8791a1;margin-top:5px}
+.trainRoute,.boardingControls,.classCompare{grid-column:1/-1}
+.trainRoute{border-top:1px solid #edf0f5;padding-top:14px}
+.trainRoute h4{display:flex;align-items:center;gap:7px;margin:0 0 11px;color:#43516a}
+.routeStops{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:3px 0 8px}
+.routeStop{min-width:130px;position:relative;display:flex;flex-direction:column;gap:5px;padding:10px 18px 10px 0;color:#6b778b}
+.routeStop:after{content:"";position:absolute;left:2px;right:18px;top:4px;height:2px;background:#d8dfeb}
+.routeStop:before{content:"";position:absolute;left:0;top:0;width:9px;height:9px;background:#c3ccd9;border-radius:50%;z-index:1}
+.routeStop b{font-size:12px}
+.routeStop small{font-size:10px;color:#8791a1}
+.activeRouteStop:before{background:#3268d9}
+.activeRouteStop:after{background:#8daef0}
+.boardingControls{display:flex;align-items:end;gap:12px;padding:13px;background:#f7f9fc;border-radius:10px}
+.boardingControls label{display:flex;flex-direction:column;gap:6px;color:#667085;font-size:12px;font-weight:700;flex:1}
+.boardingControls select,.searchFilters select{height:40px;border:1px solid #dde3ec;border-radius:8px;background:#fff;padding:0 9px;color:#24324a}
+.boardingControls>span{font-size:12px;color:#3268d9;font-weight:700;padding-bottom:11px;white-space:nowrap}
+.classCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.classOption{min-width:0;display:grid;grid-template-columns:minmax(95px,1fr) auto minmax(105px,.8fr) auto;align-items:center;gap:10px;padding:10px;border:1px solid #e6ebf2;border-radius:9px}
+.classOption>div:first-child,.classSeats{display:flex;flex-direction:column;gap:3px}
+.classOption>div:first-child strong{font-size:13px}
+.classOption>div:first-child span,.classSeats small,.classPrice small{font-size:10px;color:#8791a1}
+.classPrice{font-weight:800;white-space:nowrap}
+.classPrice small{display:block;font-weight:400}
+.classSeats{font-size:11px;color:#39835c}
+.classSeats b{font-size:11px}
+.classOption .primary{padding:8px 11px}
+.classOption .primary:disabled{background:#c9d1df;cursor:not-allowed}
+@media(max-width:1100px){.expandedTrainCard{grid-template-columns:1fr 1fr}.classCompare{grid-template-columns:1fr}}
+@media(max-width:700px){.compactSearch>.stationPicker{flex-basis:100%}.boardingControls{align-items:stretch;flex-direction:column}.boardingControls>span{padding:0}.classOption{grid-template-columns:1fr auto}.classSeats{grid-column:1}.classOption .primary{grid-column:2;grid-row:1/4}.expandedTrainCard{grid-template-columns:1fr}.routeStop{min-width:115px}}
